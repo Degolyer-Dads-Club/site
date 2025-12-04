@@ -304,7 +304,7 @@ export default function Home() {
                   </div>
                   <div>
                     <h4 className="font-semibold text-gray-900">Email</h4>
-                    <p className="text-gray-600">info@degolyerdads.org</p>
+                    <p className="text-gray-600">degolyerdads@gmail.com</p>
                   </div>
                 </div>
               </div>
