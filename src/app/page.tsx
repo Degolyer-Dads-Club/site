@@ -73,6 +73,16 @@ export default function Home() {
 
   return (
     <div className="min-h-screen bg-white">
+      {/* Auction Banner */}
+      <a
+        href="https://event.auctria.com/2d668461-5c5c-4ae0-ace6-18d49c16f2b5/"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="sticky top-0 z-50 block bg-amber-400 hover:bg-amber-500 text-gray-900 text-center px-4 py-5 font-bold text-lg md:text-xl shadow-md transition-colors"
+      >
+        🎉 Join us for our Auction on Saturday, April 11, 2026 at the Sparkman Clubhouse — Buy Your Tickets Now! →
+      </a>
+
       {/* Navigation */}
       <nav className="bg-teal-600 text-white shadow-lg">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -479,9 +489,9 @@ export default function Home() {
               <p className="text-gray-600 mb-6">
                 Check out our previous auction to see the types of items and experiences we offer.
               </p>
-              <a 
-                href="https://event.auctria.com/f686fa91-5ca3-47c8-8ede-cd4b66145729" 
-                target="_blank" 
+              <a
+                href="https://event.auctria.com/2d668461-5c5c-4ae0-ace6-18d49c16f2b5/"
+                target="_blank"
                 rel="noopener noreferrer"
                 className="inline-block bg-teal-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-teal-700 transition-colors text-lg"
               >
